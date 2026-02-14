@@ -1,0 +1,10 @@
+============================================================
+Traceback (most recent call last):
+  File "E:\Thooral\Rapid-100\train_with_whisper.py", line 640, in <module>
+    run_whisper_training(
+  File "E:\Thooral\Rapid-100\train_with_whisper.py", line 469, in run_whisper_training
+    print("\U0001f6a8 RAPID-100 Whisper-Enhanced Training Pipeline")
+  File "C:\Users\KARTHIK\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f6a8' in position 0: character maps to <undefined>

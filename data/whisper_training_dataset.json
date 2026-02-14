@@ -1,0 +1,842 @@
+[
+  {
+    "text": "Building full poor Heyveradhu. Yara Vathu Ali Irikaanga need help.",
+    "original_text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Need help!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Perry A. The Factory LA Ava's Aram Vanga can jam Peru.",
+    "original_text": "Periya thee factory la. Avasaram vanga konjam paaru.",
+    "category": "fire",
+    "severity": 2,
+    "source": "whisper"
+  },
+  {
+    "text": "There's a huge fire at office building. Please send fire brigade not too serious.",
+    "original_text": "There's a huge fire at office building. Please send fire brigade Not too serious.",
+    "category": "fire",
+    "severity": 2,
+    "source": "whisper"
+  },
+  {
+    "text": "Bik A.L. Keach Heavis and Hutton near T-Nuggar bleeding heavily.",
+    "original_text": "Bike aal keezhe vizhundhutan near T Nagar Bleeding heavily!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "fire in parking lot at Bandra West. Vehicles burning very urgent.",
+    "original_text": "Fire in parking lot at Bandra West. Vehicles burning Very urgent!",
+    "category": "fire",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Fire in parking lot at Untherry. Vehicles burning Savya Vanduram.",
+    "original_text": "Fire in parking lot at Andheri. Vehicles burning Saavu vandhurum!",
+    "category": "fire",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Big accident boss, Scooter 8 IKITI SHAKAN not place Paxam Rambo Mozam.",
+    "original_text": "Big accident boss, scooter adichidichu Connaught Place pakkam Romba mosam!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "by KAL Keijhev is in Hüttin near railway station bleeding heavily.",
+    "original_text": "Bike aal keezhe vizhundhutan near railway station Bleeding heavily!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "fire fire at T-Nugger the building is Bernay Wind noise and G-Injured",
+    "original_text": "Fire! Fire at T Nagar! The building is burni [wind noise] ng Injured!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "kidnapping attempt. A bike tried to take a child near main market need immediate help.",
+    "original_text": "Kidnapping attempt! A bike tried to take a child near main market Need immediate help!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Fire in parking lot at Salt Lake. Vehicles burning Cayamaya D-Sho.",
+    "original_text": "Fire in parking lot at Salt Lake. Vehicles burning Kaayam aayidichu!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Major collision between a scooter A-traffic sounds and even near near signal very urgent.",
+    "original_text": "Major collision between a scooter a [traffic sounds] nd van near near signal Very urgent!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Fight broke out at Brigade Road. People have weapons please hurry.",
+    "original_text": "Fight broke out at Brigade Road. People have weapons Please hurry!",
+    "category": "crime",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Big accident boss, Scooter 8 Ike-Ee should solve Lake Paxom they might die.",
+    "original_text": "Big accident boss, scooter adichidichu Salt Lake pakkam They might die!",
+    "category": "accident",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Short circuit caused fire in apartment Kanjam Paru.",
+    "original_text": "Short circuit caused fire in apartment konjam paaru.",
+    "category": "fire",
+    "severity": 2,
+    "source": "whisper"
+  },
+  {
+    "text": "Someone collapsed at school road. They are responsive but um hurts a veer situation.",
+    "original_text": "Someone collapsed at school road. They are responsive but ...um...  hurt Severe situation!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Gas cylinder Veda Shiti Shatemple Street LA Fire Brigaden up in Ghani immediate help.",
+    "original_text": "Gas cylinder vedichidichu temple street la. Fire brigade anuppunga Need immediate help!",
+    "category": "fire",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Stroke symptoms. Fathers face drooping. Can't speak properly multiple casualties.",
+    "original_text": "Stroke symptoms! father's face drooping, can't speak properly Multiple casualties!",
+    "category": "medical",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Kitchen fire got out of control at Temple Street they am please please please I die",
+    "original_text": "Kitchen fire got out of control at temple street They m please please please ight die!",
+    "category": "fire",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Group of people attacking a Perso phone breaking up in at main markets of your situation.",
+    "original_text": "Group of people attacking a perso [phone breaking up] n at main market Severe situation!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "There's been background noise a car accident on Connaught Place. People are injured they might die.",
+    "original_text": "There's been [background noise]  a car accident on Connaught Place. People are injured They might die!",
+    "category": "accident",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Avisa muffled RM. Mother Kumucho Vitamuriyela they might die.",
+    "original_text": "Avasa [muffled] rm! mother ku moochu vidamudiyala They might die!",
+    "category": "medical",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Pregnant woman in labor at highway. Need immediate help just checking.",
+    "original_text": "Pregnant woman in labor at highway! Need immediate help Just checking.",
+    "category": "medical",
+    "severity": 1,
+    "source": "whisper"
+  },
+  {
+    "text": "Prasava Valla. MG Road law pregnant lady Ira Kanga injured.",
+    "original_text": "Prasava vali! MG Road la pregnant lady irukanga Injured!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "severe allergic reaction. A shouting MMA's face swelling up calium aideshew.",
+    "original_text": "Severe allergic reaction! a [shouting] mma's face swelling up Kaayam aayidichu!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Laurie Polonomi-Dikiti-Shu-M-G-Road main road law need help.",
+    "original_text": "Lorry palanam adichidichu MG Road main road la Need help!",
+    "category": "accident",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Thyradon & Chapla nazane derukinhizzaan up in Gau injured",
+    "original_text": "Thirudan en shop la nuzhaindhurukkaan! Police anuppunga Injured!",
+    "category": "crime",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Current short-edged issue, the Potish of Irocho severe situation.",
+    "original_text": "Current short aagidichu, thee padichu viruchu Severe situation!",
+    "category": "fire",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Current short-eggity shoe, the Potish of Iraturamba Mozam.",
+    "original_text": "Current short aagidichu, thee padichu viruchu Romba mosam!",
+    "category": "fire",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "fire fire at main market the building is burning very urgent",
+    "original_text": "Fire! Fire at main market! The building is burning Very urgent!",
+    "category": "fire",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Someone is breaking into my apartment. Please send police rambumozam.",
+    "original_text": "Someone is breaking into my apartment! Please send police Romba mosam!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Vairavallaramba at Higam. Hospital Pogan emergent injured.",
+    "original_text": "Vayiru vali romba adhigam. Hospital poganum urgent Injured!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "someone overdosed at mosque area. They are unconscious. It's very critical.",
+    "original_text": "Someone overdosed at mosque area. They are unconscious It's very critical!",
+    "category": "medical",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "bus accident on Anna Nuggar. Many people her please hurry.",
+    "original_text": "Bus accident on Anna Nagar! Many people hurt Please hurry!",
+    "category": "accident",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Suspicious person with gun-seen near church road very serious, come fast.",
+    "original_text": "Suspicious person with gun seen near church road Very serious, come fast!",
+    "category": "crime",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "A person fainted at untherey. They seem bleeding heavily they might die.",
+    "original_text": "A person fainted at Andheri. They seem bleeding heavily They might die!",
+    "category": "medical",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Vairavallaramba at Higam. Hospital Pogan emergency severe situation.",
+    "original_text": "Vayiru vali romba adhigam. Hospital poganum urgent Severe situation!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Factory fire at Ananugar. Workers might be trapped injured.",
+    "original_text": "Factory fire at Anna Nagar! Workers might be trapped Injured!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Emergency. Colleague is not breathing properly very urgent.",
+    "original_text": "Emergency! colleague is not breathing properly Very urgent!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Kudumbh Asandha Neda Kudhu. Yara Vatu Atakuranga Very Urgent.",
+    "original_text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga Very urgent!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Vairavallaramba at Higam. Hospital Pogan emergent injured.",
+    "original_text": "Vayiru vali romba adhigam. Hospital poganum urgent Injured!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Multiple vehicle pile up on Bandra West. Need ambulance immediately need immediate help.",
+    "original_text": "Multiple vehicle pile up on Bandra West. Need ambulance immediately Need immediate help!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Smoke coming from warehouse at Gachavoli Rambamozam.",
+    "original_text": "Smoke coming from warehouse at Gachibowli Romba mosam!",
+    "category": "fire",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Short circuit caused fire in school very urgent.",
+    "original_text": "Short circuit caused fire in school Very urgent!",
+    "category": "fire",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Laurie Polonomi-Dikitti-Shakaral-Bogg-Main Road Law Seams Minor But Need Assistance",
+    "original_text": "Lorry palanam adichidichu Karol Bagh main road la Seems minor but need assistance.",
+    "category": "accident",
+    "severity": 2,
+    "source": "whisper"
+  },
+  {
+    "text": "Bik A.L. Keijhev is in Hüttin near Lodzputnagar severe situation.",
+    "original_text": "Bike aal keezhe vizhundhutan near Lajpat Nagar Severe situation!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "hit and run case on ananugar. Victim is on the road very urgent.",
+    "original_text": "Hit and run case on Anna Nagar. Victim is on the road Very urgent!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "I'm being followed by a known person. I'm SC. I'm, Art Bleeding Heavenly.",
+    "original_text": "I'm being followed by unknown person. I'm sc ...um... ared Bleeding heavily!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Someone collapsed at church road. They are unconscious can you advise?",
+    "original_text": "Someone collapsed at church road. They are unconscious Can you advise?",
+    "category": "medical",
+    "severity": 1,
+    "source": "whisper"
+  },
+  {
+    "text": "by KAL Keijhivas and Hüton near Jubilee Hills they might die.",
+    "original_text": "Bike aal keezhe vizhundhutan near Jubilee Hills They might die!",
+    "category": "accident",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "and Sun Kuhar attack Veradhu. Ambulance in up in Gavari urgent.",
+    "original_text": "En son ku heart attack varudhu. Ambulance anuppunga Very urgent!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "and phone thyroid epiton on their e-larombo mosaim.",
+    "original_text": "En phone thirudipotaan Andheri la Romba mosam!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Hit and run case on Gachiboli. Person is injured need immediate help.",
+    "original_text": "Hit and run case on Gachibowli. Person is injured Need immediate help!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "child having seizures at carol bog. please hurry please hurry",
+    "original_text": "Child having seizures at Karol Bagh! Please hurry Please hurry!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "There's a robbery happening at a hospital road need immediate help.",
+    "original_text": "There's a robbery happening at  ...uh... hospital road Need immediate help!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Radum crying nilkola, kayaam parasug. Help penu and gya please hurry.",
+    "original_text": "Ratham [crying]  nilkala, kaayam perisu. Help pannunga Please hurry!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Fight broke out at Ananugar. People have weapons they might die.",
+    "original_text": "Fight broke out at Anna Nagar. People have weapons They might die!",
+    "category": "crime",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Someone is breaking into my apartment. Please send pole shouting ice injured.",
+    "original_text": "Someone is breaking into my apartment! Please send pol [shouting] ice Injured!",
+    "category": "crime",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "someone overdosed at Benjara Hills. They are unconscious please hurry.",
+    "original_text": "Someone overdosed at Banjara Hills. They are unconscious Please hurry!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "someone overdosed at Carol Bogg. They are unconscious need immediate help.",
+    "original_text": "Someone overdosed at Karol Bagh. They are unconscious Need immediate help!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Someone is breaking into my shop. Please send police of your situation.",
+    "original_text": "Someone is breaking into my shop! Please send police Severe situation!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Vairavallaramba at Higam. Hospital Pogan emergent need help.",
+    "original_text": "Vayiru vali romba adhigam. Hospital poganum urgent Need help!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "bus accident on near signal. Many people hurt not too serious.",
+    "original_text": "Bus accident on near signal! Many people hurt Not too serious.",
+    "category": "accident",
+    "severity": 2,
+    "source": "whisper"
+  },
+  {
+    "text": "accident reported. Vehicle crashed into barricade at Brigade Road need immediate help.",
+    "original_text": "Accident reported! Vehicle crashed into barricade at Brigade Road Need immediate help!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "accident reported. Vehicle crashed into barricade at main market very serious, come fast.",
+    "original_text": "Accident reported! Vehicle crashed into barricade at main market Very serious, come fast!",
+    "category": "accident",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Pregnant woman in labor at hospital road. Need immediate help, need immediate help.",
+    "original_text": "Pregnant woman in labor at hospital road! Need immediate help Need immediate help!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Kudumbh Sanda Neda Kudhu. Yoravathu Atagaranga Kaya Meyadishu.",
+    "original_text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Kudumbh Sanda Neda Kudhu. Yeah hello. Hello. Arawathu Atakuranga Please Hurry.",
+    "original_text": "Kudumba sanda nadakudhu. Ya hello? hello? aravathu adikuranga Please hurry!",
+    "category": "crime",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Prasava Valli. Near signal law pregnant lady Ira Kanga need age shouting help.",
+    "original_text": "Prasava vali! near signal la pregnant lady irukanga Need h [shouting] elp!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Perry A. The Restaurant LA Ava's Aram van Gha injured.",
+    "original_text": "Periya thee restaurant la. Avasaram vanga Injured!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Someone stole my wallet at Park Street, can you advise?",
+    "original_text": "Someone stole my wallet at Park Street Can you advise?",
+    "category": "crime",
+    "severity": 1,
+    "source": "whisper"
+  },
+  {
+    "text": "Big accident boss, truck a dikitty ship park street pack some please hurry.",
+    "original_text": "Big accident boss, truck adichidichu Park Street pakkam Please hurry!",
+    "category": "accident",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Suspicious person with rod seen near Carol Bogg Kaya meyadishu.",
+    "original_text": "Suspicious person with rod seen near Karol Bagh Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Khudumba sandanadakhudhu! Yarevathu Adakuranga. דвин",
+    "original_text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga Very urgent!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Perry A. The Mall LA Ava's Ayrham Van Gogh's checking.",
+    "original_text": "Periya thee mall la. Avasaram vanga Just checking.",
+    "category": "fire",
+    "severity": 1,
+    "source": "whisper"
+  },
+  {
+    "text": "Bik AAL Keach Heavis and Hütton Near Railway Station injured.",
+    "original_text": "Bike aal keezhe vizhundhutan near railway station Injured!",
+    "category": "accident",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Please send help. AV Hello. Hello. And has overturned Unconnaught place bleeding heavily.",
+    "original_text": "Please send help! A v hello? hello? an has overturned on Connaught Place Bleeding heavily!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "The. The Pudachayrocha school siren sounds road law injured.",
+    "original_text": "Thee! Thee pudichiruchu school  [siren sounds] road la Injured!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "or away AL-Mayanjeev is in Tanjubali Hills, La Ramba, Mozamb.",
+    "original_text": "Oru aal mayangi vizhundhaan Jubilee Hills la Romba mosam!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "My mother is having a heart attack. Please send ambulance bleeding heavily.",
+    "original_text": "My mother is having a heart attack! Please send ambulance Bleeding heavily!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "sugar patient, and apama yangaduchu severe situation.",
+    "original_text": "Sugar patient, en appa mayangiduchu Severe situation!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Auto-Rickshaw accident near Temple Street. Driver is crying in pain injured.",
+    "original_text": "Auto rickshaw accident near temple street. Driver is crying in pain Injured!",
+    "category": "accident",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Group of people attacking a person at Kahnat Place need immediate heat traffic sounds LP.",
+    "original_text": "Group of people attacking a person at Connaught Place Need immediate he [traffic sounds] lp!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Fight broke out at Bandra West. People have weapons bleeding heavily.",
+    "original_text": "Fight broke out at Bandra West. People have weapons Bleeding heavily!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "and Perst Thyra Dipaton Jubilee Hills Lock and Jam Paru.",
+    "original_text": "En purse thirudipotaan Jubilee Hills la konjam paaru.",
+    "category": "crime",
+    "severity": 2,
+    "source": "whisper"
+  },
+  {
+    "text": "accident reported. Vehicle crashed into divider at Jubilee Hills need immediate help.",
+    "original_text": "Accident reported! Vehicle crashed into divider at Jubilee Hills Need immediate help!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Domestic violence at T-Nuggar. Someone is get, um, Inherit multiple casualties.",
+    "original_text": "Domestic violence at T Nagar. Someone is gett ...um... ing hurt Multiple casualties!",
+    "category": "crime",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "bus accident on Brigade Road. People trapped need immediate help.",
+    "original_text": "Bus accident on Brigade Road! People trapped Need immediate help!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Current short-edged issue, the Potish of Irocho need immediate help.",
+    "original_text": "Current short aagidichu, thee padichu viruchu Need immediate help!",
+    "category": "fire",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "bus accident on Kahn-Noughtplace. Many people hurt Rambamozam.",
+    "original_text": "Bus accident on Connaught Place! Many people hurt Romba mosam!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Laurie Polonomi-Dikideshu-MG Road Main Road Lavi-Maitai",
+    "original_text": "Lorry palanam adichidichu MG Road main road la They might die!",
+    "category": "accident",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Chain snatching happened at bus stand thief ran towards east need help.",
+    "original_text": "Chain snatching happened at bus stand. Thief ran towards east Need help!",
+    "category": "crime",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "There's a huge fire at shop. Please send fire brigade injured.",
+    "original_text": "There's a huge fire at shop. Please send fire brigade Injured!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Gas leak and fire at Carol Bug. People trapped inside need help.",
+    "original_text": "Gas leak and fire at Karol Bagh. People trapped inside Need help!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Gas cylinder Veda Shitty should temple street LA fire brigade and up in Gajas checking.",
+    "original_text": "Gas cylinder vedichidichu temple street la. Fire brigade anuppunga Just checking.",
+    "category": "fire",
+    "severity": 1,
+    "source": "whisper"
+  },
+  {
+    "text": "Adisha Khandairukanga and a Nugar LA Biomiraku need help.",
+    "original_text": "Adichu kondirukaanga Anna Nagar la. Bayama irukku Need help!",
+    "category": "crime",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "and phone thyroid apot on ananugar lob leading heavily.",
+    "original_text": "En phone thirudipotaan Anna Nagar la Bleeding heavily!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Diabetic Emergency. Grandfather Sugar Level dropped suddenly injured.",
+    "original_text": "Diabetic emergency! grandfather sugar level dropped suddenly Injured!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Stroke symptoms. Colleagues face drooping. Can't speak properly can jam paru.",
+    "original_text": "Stroke symptoms! colleague's face drooping, can't speak properly konjam paaru.",
+    "category": "medical",
+    "severity": 2,
+    "source": "whisper"
+  },
+  {
+    "text": "eem static regency. Mother is not breathing properly bleeding heavily.",
+    "original_text": "Eme [static] rgency! mother is not breathing properly Bleeding heavily!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Forest fire spreading towards Ananagar. Need help any, uh, add help.",
+    "original_text": "Forest fire spreading towards Anna Nagar. Need help Ne ...uh... ed help!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "hit and run case on Lajputnagar. Someone needs help severe situation.",
+    "original_text": "Hit and run case on Lajpat Nagar. Someone needs help Severe situation!",
+    "category": "accident",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Pregnant woman in labor at T Nuggar. Need immediate help injured.",
+    "original_text": "Pregnant woman in labor at T Nagar! Need immediate help Injured!",
+    "category": "medical",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Please send help. A van has overturned on T-Nugger just checking.",
+    "original_text": "Please send help! A van has overturned on T Nagar Just checking.",
+    "category": "accident",
+    "severity": 1,
+    "source": "whisper"
+  },
+  {
+    "text": "Short circuit caused fire in hospital Coyote Mediciou.",
+    "original_text": "Short circuit caused fire in hospital Kaayam aayidichu!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "someone collapsed at hospital road. They are critical Rambo Mozam.",
+    "original_text": "Someone collapsed at hospital road. They are critical Romba mosam!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Suspicious person with blade seen near highway bleeding heavily.",
+    "original_text": "Suspicious person with blade seen near highway Bleeding heavily!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Big accident boss, auto-edykideshaneer signal paxom Savya Vendoram",
+    "original_text": "Big accident boss, auto adichidichu near signal pakkam Saavu vandhurum!",
+    "category": "accident",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Stroke symptoms. Neighbors face drooping, can't speak properly very urgent.",
+    "original_text": "Stroke symptoms! neighbor's face drooping, can't speak properly Very urgent!",
+    "category": "medical",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "The. The Pudachairuchagachavoli La Need Immediate Help.",
+    "original_text": "Thee! Thee pudichiruchu Gachibowli la Need immediate help!",
+    "category": "fire",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "Current short-edged issue, the Potish of Irocho can you advise?",
+    "original_text": "Current short aagidichu, thee padichu viruchu Can you advise?",
+    "category": "fire",
+    "severity": 1,
+    "source": "whisper"
+  },
+  {
+    "text": "Suspicious person with blade seen near Lodgeputnuga are very urgent.",
+    "original_text": "Suspicious person with blade seen near Lajpat Nagar Very urgent!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "A bike rider got hit by a car near on therey it's very critical.",
+    "original_text": "A bike rider got hit by a car near Andheri It's very critical!",
+    "category": "accident",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "fire fire at an anugher the building is burning its very critical",
+    "original_text": "Fire! Fire at Anna Nagar! The building is burning It's very critical!",
+    "category": "fire",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "kidnapping attempt. A car tried to take a child near Brigade Road they might die.",
+    "original_text": "Kidnapping attempt! A car tried to take a child near Brigade Road They might die!",
+    "category": "crime",
+    "severity": 5,
+    "source": "whisper"
+  },
+  {
+    "text": "Laurie Polonomi-Dikitty Shijubili Hills main road law need help.",
+    "original_text": "Lorry palanam adichidichu Jubilee Hills main road la Need help!",
+    "category": "accident",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Building full-pull HVA unclear Rudhu. Yara Vathu Ali Irikaanga Anamila, but concerned.",
+    "original_text": "Building full puhai va [unclear] rudhu. Yaaravathu ullae irukaanga Onnum illa, but concerned.",
+    "category": "fire",
+    "severity": 1,
+    "source": "whisper"
+  },
+  {
+    "text": "fire fire at school road the building is burning need help",
+    "original_text": "Fire! Fire at school road! The building is burning Need help!",
+    "category": "fire",
+    "severity": 3,
+    "source": "whisper"
+  },
+  {
+    "text": "Suspicious a.a.l.i.e. by Emma I. Raku knife vaturakon very urgent",
+    "original_text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan Very urgent!",
+    "category": "crime",
+    "severity": 4,
+    "source": "whisper"
+  },
+  {
+    "text": "kidnapping attempt. A lorry tried to take a child near highway they might die.",
+    "original_text": "Kidnapping attempt! A lorry tried to take a child near highway They might die!",
+    "category": "crime",
+    "severity": 5,
+    "source": "whisper"
+  }
+]

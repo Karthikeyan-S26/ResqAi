@@ -1,0 +1,55 @@
+# RAPID-100 .gitignore
+# ====================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# Local lib folder (large dependencies)
+lib/
+
+# Environment variables (sensitive)
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+uploads/*
+!uploads/.gitkeep
+*.db
+*.sqlite3
+
+# Models (regenerate with train_model.py)
+# Uncomment to exclude models from git
+# models/*.joblib
+
+# Audio files
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.m4a
+*.webm
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Distribution
+dist/
+build/
+*.egg-info/

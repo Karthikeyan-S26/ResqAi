@@ -1,0 +1,6002 @@
+[
+  {
+    "text": "Diabetic emergency! mother sugar level dropped suddenly Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Andheri",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Gas leak and fire at T Nagar. People trapped inside Very serious, come fast!",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Major collision between a bike and truck near Koramangala",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on school road. Multiple people affected",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A tempo has overturned on MG Road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at Anna Nagar. Thief ran towards south Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee school la. Avasaram vanga Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into divider at bus stand",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at  [background noise] Park Street! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Severe allergic reaction! wife's face swelling up Very urgent!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Emergency! wife is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Suspicious person with gun seen near temple street",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at Bandra West. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kidnapping attempt! A van tried to take a child near Jubilee Hills",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near hospital road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Child having seizures at Park Street! Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Severe allergic reaction! colleague's face swelling up Bleeding heavily!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "A person fainted at Banjara Hills. They seem responsive but hurt",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone stole my purse at Bandra West",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga Kaayam aayidichu!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! church road la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en house la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! amma is having severe chest pai [shouting] n",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "A bike rider got hit by a tempo near Park Street",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at Bandra West. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu Koramangala main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga temple street la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Ki [unclear] dnapping attempt! A truck tried to take a child near temple street",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at main market. Vehicles burning Romba mosam!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan railway station la Kaayam aayidichu!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Old person fell down at Anna Nagar. Cannot move Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu main market. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on Park Street. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious person with rod seen near Koramangala",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from hospital at railway station Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "I'm being followed by a stranger. I'm scared Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a scooter and bus near railway station",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at Anna Nagar! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone stole my laptop at Koramangala Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on near signal! Many people hurt",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from restaurant at highway Romba mosam!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone threatened me with a blade",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at Andheri. They seem responsive but hurt",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at MG Road. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Old person fell down at Koramangala. Cannot move",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my house! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "A person fainted at main market. They seem not moving Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my shop! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Truck lost control and hit barricade on school road Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu railway station. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "En amma ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Chain snatching happened at Karol Bagh. Thief ran towards north",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "My mother is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Fight broke out at temple street. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! mother's face drooping, can't speak properly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at Anna Nagar. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Park Street Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! hospital road la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Forest fire spreading towards highway. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Chain pudungipotan church road pakkam",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at temple street Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by two men on a bike. I'm scared Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on hospital road. Someone needs help",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at Bandra West. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone is breaking into my apartment! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near [crowd noise]  Gachibowli. Driver is critical Severe situation!",
+    "category": "accident",
+    "severity": 4
+  },
+  {
+    "text": "En mother ku heart attack varudhu. Ambulance anuppunga Very serious, come fast!",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Lorry palanam adichidichu hospital road main road la Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in restaurant Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Sugar patient, en son mayangiduchu Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at Brigade Road. Thief ran towards west Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at temple street",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bus accident on Koramangala! Many people hurt",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near main market. Driver is very weak Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by group of people. I'm scared Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Severe allergic reaction! appa's face swelling up",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan Brigade Road la Kaayam aayidichu!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A bus has overturned on Jubilee Hills Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! Park Street la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! father is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Emergency! son is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Lorry palanam adichidichu Koramangala main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A van has overturned on school road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! husband's face drooping, can't speak properly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on Jubilee Hills. Someone is hurt badly Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en apartment la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on railway station. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a car and lorry near Brigade Road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "My wife is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "A person fainted at main market. They seem critical",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Sugar patient, en daughter mayangiduchu",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Kidnapping attempt! A car tried to take a child near Jubilee Hills",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a car near railway station",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at MG Road. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Electrical fire started in restaurant. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's been a car accident on railway station. Multiple people affected",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga mosque area la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Severe allergic reaction! friend's face swelling up",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Electrical fire started in godown. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bus accident on Brigade Road! Passengers injured Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Severe allergic reaction! father's face swelling up",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Emergency! friend is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Prasava vali! Park Street la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A bike has overturned on near signal",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at MG Road! The building is burning Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Break in at shop. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in mall",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Big accident boss, bus adichidichu temple street pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Child having seizures at Bandra West! Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! colleague sugar level dropped suddenly Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into wall at main market Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A car has overturned on Banjara Hills Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's a robbery happening at Gachibowli Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at Andheri. They are not moving",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee hospital la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Smoke coming from shop at Bandra West Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Diabetic emergency! neighbor sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by two men on a bike. I'm scared Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at Bandra West. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on temple street. Someone is hurt badly",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! colleague is having severe chest pain Romba mosam!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Child having seizures at near signal! Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, van adichidichu Koramangala pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "En neighbor ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "I'm being followed by a stranger. I'm scared",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into pole at church road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "En husband ku heart attack varudhu. Ambulance anuppunga It's very critical!",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Stroke symptoms! father's face drooping, can't speak properly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at main market. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near Gachibowli. Driver is not moving",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Pregnant woman in labor at mosque area! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Pregnant woman in labor at Andheri! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at mosque area. Someone is getting hurt Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Brigade Road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Pre [background noise] gnant woman in labor at Connaught Place! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at railway station. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at bus stand. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bus accident on Banjara Hills! Many people hurt",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Emergency! friend is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Smoke coming from shop at school road",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Multiple vehicle pile up on highway. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Truck lost control and hit footpath on Salt Lake Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a truck and car near Connaught Place Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near T Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Lajpat Nagar la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at Jubilee Hills. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Avasarm! grandmother ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "My son is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Big accident boss, car adichidichu Koramangala pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at Gachibowli",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Pregnant woman in labor at T Nagar! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by unknown person. I'm scared",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from hospital at near signal",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Smoke coming from shop at near signal",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Yenakku help vendum! Car accident aayidichu Banjara Hills la Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Domestic violence at near signal. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at Jubilee Hills Romba mosam!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near T Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at Koramangala. They seem bleeding heavily",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Electrical fire started in school. Spreading fast [crying] ",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "I'm being  ...uh... followed by unknown person. I'm scared Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into divider at Koramangala Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at main market. People trapped inside It's very critical!",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Diabetic emergency! colleague sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at Brigade Road. They are unconscious",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Forest fire spreading towards Park Street. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Chain snatching happened at church road. Thief ran towards east",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan mosque area la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone overdosed at Bandra West. They are responsive but hurt",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga hospital road la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at Anna Nagar. Thief ran towards back alley",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at Jubilee Hills. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Forest fire spreading towards T Nagar. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Electrical fire started in hospital. Spreading fast Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Domestic violence at school road. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "En appa ku heart attack varudhu. Ambulance anuppunga Very serious, come fast!",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "En neighbor ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "There's been a car accident on school road. Someone is hurt badly",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someo [crowd noise] ne is breaking into my apartment! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Emergency! mother is not breathing properly They might die!",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at Anna Nagar Romba mosam!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Lorry palanam adichidichu Banjara Hills main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu near signal la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Factory fire at near signal! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Thirudan en car la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Connaught Place la. Bayama irukku Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Emergency! grandfather is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Gas cylinder vedichidichu Bandra West la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Break in at apartment. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at T Nagar! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palana ...uh... m adichidichu Jubilee Hills main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone overdosed at highway. They are crying in pain",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at highway! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near bus stand Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "My son is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Someone is choking at Koramangala. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at Park Street",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Yenakku help vendum! Car accident aayidichu near signal la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Emergency! [crying]  grandmother is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into footpath at mosque area",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at railway station. People have weapons Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone is breaking into my shop! Please send police Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in school. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Electrical fire started in hospital. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's a huge fire at restaurant. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "My wife is having a heart attack! Please send ambulance Multiple casualties!",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Someone is choking at near signal. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, bus adichidichu Banjara Hills pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at bus stand. Thief ran towards south Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Bandra West Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near Andheri. Driver is not moving Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on near signal. Need ambulance immediately Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in restaurant Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Severe allergic reaction! grandfather's face swelling up Need immediate help!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Factory fire at highway! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Acciden [background noise] t reported! Vehicle crashed into wall at Gachibowli",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu Lajpat Nagar. Avasaram vaa Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at MG Road. Thief ran towards main road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at church road! Workers might be trapped Saavu vandhurum! [muffled] ",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Avasarm! wife ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Break in at office. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu Salt Lake la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "I'm being followed by two men on a bike. I'm scared Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Major collision between a auto and bus near near signal",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain pudungipotan hospital road pakkam Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on Bandra West. Someone needs help",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Old person fell down at near signal. Leg might be broken Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a scooter near Koramangala",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at temple street. They are bleeding heavily",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan Andheri la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Avasarm! husband ku moochu vi [crowd noise] damudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en apartment la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on Banjara Hills. Someone is hurt badly Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Ra ...uh... tham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at hospital road! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Smoke coming from factory at Andheri Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Gas cylinder vedichidichu Anna Nagar la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's been a car accident on school road. People are injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, car adichidichu bus stand pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's a huge fire at apartment. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Break in at car. Intruders still inside Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in shop. Spreading fast Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Big accident boss, tempo adichidichu church road pakkam Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into barricade at Connaught Place",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu railway station la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Severe allergic reaction! appa's face swelling up Need immediate help!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Gas cylinder vedichidichu Jubilee Hills la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Truck lost control and hit footpath on Bandra West Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga T Nagar la. Bayama irukku Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at temple street. They are not moving Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu T Nagar main road la Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone overdosed at school road. They are critical",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Forest fire spreading towards Connaught Place. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kitchen fire got out of control at Koramangala",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Thirudan en shop la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near bus stand",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by unknown person. I'm scared Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at hospital road. Vehicles burning Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "My amma is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Someone threatened me with a knife Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga bus stand la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu Karol Bagh la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Lorry palanam adichidichu Karol Bagh main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from warehouse at Jubilee Hills",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Group of people attacking a person at Jubilee Hills",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Brigade Road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "En mother ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Adichu kondirukaanga Bandra West la. Bayama irukku Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at Brigade Road. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Someone is choking at Salt Lake. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bus accident on Koramangala! People trapped It's very critical!",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Yenakku help vendum! Car accident aayidichu church road la Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! amma sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee go [muffled] down la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Auto rickshaw accident near Bandra West. Driver is unconscious Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at near signal. Thief ran towards west Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Avasarm! father ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from restaurant at temple street",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "I'm being followed by unknown person. I'm scared Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu Lajpat Nagar la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Domestic violence at Gachibowli. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at highway! The building is burning Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Adichu kondirukaanga Gachibowli la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's a robbery happening at bus stand",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Yenakku help vendum! Car accident aayidichu Koramangala la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "My father is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Someone is choking at MG Road. Please hurry Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at Bandra West",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone overdosed at MG Road. They are unconscious",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my office! Please send police Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in office building. Spreading fast Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Electrical fire started in godown. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Forest fire spreading towards MG Road. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's a huge fire at godown. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into tree at church road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan church road la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu Gachibowli la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on temple street. Person is injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on Bandra West! Many people hurt",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Hit and run case on Connaught Place. Someone needs help",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on Bandra West. Someone is hurt badly",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at Jubilee Hills! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Bus accident on highway! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Bus accident on Lajpat Nagar! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "A bike rider got hit by a tempo near Karol Bagh",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu Banjara Hills main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Sugar patient, en neighbor mayangiduchu Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en car la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu T Nagar la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Lorry palanam adichidichu Brigade Road main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's a huge fire at school. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fire in parking lot at T Nagar. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fight broke out at highway. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fi [traffic sounds] re! Fire at near signal! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious person with rod seen near Koramangala Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in shop. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Diabetic emergency! colleague sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Child having seizures at highway! Please hurry Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into pole at bus stand Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by a stranger. I'm scared",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! Park Street la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone overdosed at Lajpat Nagar. They are responsive but hurt",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Kud [crying] umba sanda nadakudhu. Yaaravathu adikuranga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! daughter's face drooping, can't speak properly Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu church road main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Pregnant woman in labor at Andheri! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at Karol Bagh. Someone is getting hurt Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu hospital road main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by a stranger. I'm scared",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu railway station. Avasaram vaa Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Severe allergic reaction! neighbor's face swelling up Severe situation!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious person with gun seen near near signal Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu highway la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "I'm being followed by two men on a bike. I'm scared Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Avasarm! mother ku moochu vidamudiyala Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near Andheri. Driver is responsive but hurt Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan Park Street la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Brigade Road Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain pudungipotan Anna Nagar pakkam",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by group of people. I'm scared Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Avasarm! amma ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Sugar patient, en grandfather mayangiduchu",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on Gachibowli. Multiple people affected",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into footpath at Andheri",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near mosque area. Driver is critical",
+    "category": "accident",
+    "severity": 4
+  },
+  {
+    "text": "Kidnapping attempt! A van tried to take a child near Lajpat Nagar",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at Jubilee Hills. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Adichu kondirukaanga Banjara Hills la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! husband sugar level dropped suddenly Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! grandmother sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! mother is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Group of people attacking a person at mosque area",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a van and bus near main market",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a van near Jubilee Hills",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at railway station. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! appa sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on highway! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Avasarm! daughter ku moochu vidamudiyala Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at school road Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone threatened me with a blade",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Pregnant woman in labor at mosque area! Need immediate help Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Truck lost control and hit footpath on Salt Lake Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's a huge fire at hospital. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Severe allergic reaction! son's face swelling up Very urgent!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Gas cylinder vedichidichu hospital road la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan temple street la Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at Salt Lake! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Sugar patient, en neighbor mayangiduchu",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at near signal. They seem very weak",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Hit and run case on church road. Someone needs help Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at Salt Lake. They are very weak",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu highway la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Periya thee shop la. Avasaram vanga Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Break in at apartment. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious person with rod seen near Jubilee Hills",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at Salt Lake. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Chain pudungipotan Connaught Place pakkam Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from mall at hospital road Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Smoke coming from warehouse at Park Street",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "A bike rider got hit by a scooter near hospital road Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu Jubilee Hills la Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Chain snatching happened at school road. Thief ran towards south",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Child having seizures at temple street! Please hurry Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Group of people attacking a person at MG Road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Break in at house. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from office building at school road",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into shop at Anna Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in mall. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Smoke coming from mall at Salt Lake Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's a huge fire at warehouse. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone stole my phone at highway",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Forest fire spreading towards MG Road. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Chain snatching happened at highway. Thief ran towards main road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Group of people attacking a person at Gachibowli",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! amma's face drooping, can't speak properly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Factory fire at Salt Lake! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent Severe situation!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Sugar patient, en amma mayangiduchu Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Sugar patient, en grandfather mayangiduchu",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in school",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Short circuit caused fire in apartment",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Child having seizures at Banjara Hills! Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at Gachibowli! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Avasarm! appa ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on church road. People are injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Need ambulance urgently! mother is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Chain pudungipotan MG Road pakkam",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! main market la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at Koramangala. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at T Nagar",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, car adichidichu bus stand pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Break in at apartment. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Truck lost control and hit wall on Anna Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee mall la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Vandi ottu poyidichu Anna Nagar. Avasaram vaa Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at Brigade Road. They are not moving",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from apartment at main market",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Forest fire spreading towards Anna Nagar. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Smoke coming from offic [phone breaking up] e building at school road",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Gas leak and fire at Banjara Hills. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious person with gun seen near main market",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at Lajpat Nagar. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bus accident on mosque area! Passengers injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! son's face drooping, can't speak properly Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu Park Street la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Thee! Thee pudichiruchu Koramangala la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Multiple vehicle pile up on Gachibowli. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone threatened me with a gun",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into barricade at Salt Lake",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone threatened me with a stick",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at main market. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at Andheri. They are responsive but hurt",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's a huge fire at shop. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Lorry palanam adichidichu Salt Lake main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu highway la Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into pole at Andheri",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Thirudan en car la nuzhaindhurukkaan! Police anuppunga Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious person with gun seen near near signal",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a lorry near MG Road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my office! Please send police Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Park Street",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on bus stand. Someone is hurt badly",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into wall at school road Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Break in at house. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at main market",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Thirudan en house la nuzhaindhurukkaan! Police anuppunga Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu railway station. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chi [muffled] ld having seizures at Park Street! Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at MG Road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Forest fire spreading towards main market. Need help Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "I'm being followed by unknown person. I'm scared",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone threatened me with a stick",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a lorry and bike near Salt Lake",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu main market la Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu Gachibowli main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga school road la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at mosque area! The building is burning Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Avasarm! neighbor ku moochu vidamudiyala Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Emergency! wife is not breathing properly They might die!",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Emergency! son is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Adichu kondirukaanga Banjara Hills la. Bayama irukku Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kidnapping attempt! A auto tried to take a child near MG Road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at Bandra West. They seem crying in pain Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at Salt Lake! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Hit and run case on main market. Person is injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in office building",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's been a car accident on bus stand. People are injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at MG Road Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Major collision between a bike and bike near Jubilee Hills Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Hit and run case on Salt Lake. Someone needs help",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan mosque area la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in restaurant. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Severe allergic reaction! daughter's face swelling up Romba mosam!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Gas cylinder vedichidichu Koramangala la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Gas leak and fire at near signal. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Please send help! A lorry has overturned on Banjara Hills",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Group of people attacking a person at bus stand",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Big acciden [crowd noise] t boss, car adichidichu school road pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious person with knife seen near Karol Bagh",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone stole my wallet at Park Street",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in office building. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Vandi ottu poyidichu hospital road. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at near signal. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Vandi ottu poyidichu Connaught Place. Avasaram vaa Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on Bandra West! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Electrical fire started in restaurant. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Big accident boss, tempo adichidichu temple street pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at MG Road! Workers might be trapped They might die!",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Someone overdosed at Koramangala. They are very weak",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! son's face drooping, can't speak properly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my office! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on school road. Someone is hurt badly Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, bike adichidichu Andheri pakkam Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Break in at house. Intruders still inside Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! main market la pregnant lady irukanga Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Please send h [unclear] elp! A tempo has overturned on Jubilee Hills",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in apartment. Spreading fast Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "En laptop thirudipotaan Salt Lake la",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in restaurant. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's been a car accident on MG Road. People are injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near Bandra West. Driver is not moving Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at Lajpat Nagar! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Lorry palanam adichidichu Anna Nagar main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "V [background noise] andi ottu poyidichu Connaught Place. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A auto has overturned on highway",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A scooter has overturned on Lajpat Nagar Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at Bandra West. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bus accident on temple street! Passengers injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at bus stand. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Break in at house. Intruders still inside Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at Koramangala! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kidnapping attempt! A lorry tried to take a child near Andheri",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Avasarm! amma ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on railway station! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on Banjara Hills. Person is injured Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan church road la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! appa's face drooping, can't speak properly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from apartment at T Nagar Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Auto rickshaw accident near Koramangala. Driver is responsive but hurt",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a scooter and auto near MG Road Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent Severe situation!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Adichu kondirukaanga Banjara Hills la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near Gachibowli. Driver is critical",
+    "category": "accident",
+    "severity": 4
+  },
+  {
+    "text": "Diabetic emergency! father sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at Anna Nagar. Thief ran towards north Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into shop at Karol Bagh",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at near signal",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Thee! Thee pudichiruchu church road la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Pregnant woman in labor at Bandra West! Need immediate help Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Prasava vali! bus stand la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu Park Street la. Fire brigade anuppunga Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Please send help! A van has overturned on church road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on Salt Lake. People are injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at Karol Bagh. Vehicles burning Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Adichu kondirukaanga Karol Bagh la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near near s [shouting] ignal Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at Andheri. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at railway station. They seem responsive but hurt Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into tree at Salt Lake",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Avasarm! son ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! T Nagar la pregnant lady irukanga Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Avasarm! neighbor ku moochu vidamudiyala Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A scooter has overturned on T Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! mother is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Kidnapping attempt! A truck tried to take a child near Jubilee Hills",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! daughter sugar level dropped suddenly Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone stole my bike at highway",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at Karol Bagh. Thief ran towards east",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Group of people attacking a person at Andheri",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into pole at church road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone overdosed at Anna [unclear]  Nagar. They are not moving",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Forest fire spreading towards Banjara Hills. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Adichu kondirukaanga railway station la. Bayama irukku Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en house la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en office la nuzhaindhurukkaan! Police anuppunga Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Forest fire spreading towards MG Road. Need help Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Electrical fire started in restaurant. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone  [siren sounds] collapsed at Gachibowli. They are not moving",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, scooter adichidichu highway pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! mother's face drooping, can't speak properly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu main market main road la Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at Koramangala. They seem unconscious",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on temple street. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in school. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Group of people attacking a person at mosque area Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bus accident on Banjara Hills! Many people hurt",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! amma is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Someone is breaking into my house! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at near signal. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Fire in parking lot at T Nagar. Vehicles burning Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Group of people attacking a person at bus stand",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Pregnant woman in labor at Banjara Hills! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at Park Street. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on MG Road. Someone is hurt badly Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at Connaught Place. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from mall at Lajpat Nagar Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Sugar patient, en friend mayangiduchu",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious person with rod seen near Banjara Hills",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Emergency! amma is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Someone collapsed at Brigade Road. They are critical",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "My daughter is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Major collision between a tempo and scooter near main market",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee school la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan Gachibowli la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Emergency! grandmother is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Forest fire spreading towards main market. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone stole my bike at mosque area",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "En friend ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Gas leak and fire at hospital road. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Someone collapsed at Andheri. They are bleeding heavily",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious person with rod seen near Karol Bagh Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Chain pudungipotan Salt Lake pakkam",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on bus stand! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Please send help! A car has overturned on Jubilee Hills",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone overdo [phone breaking up] sed at Karol Bagh. They are critical",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Child having seizures at near signal! Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Group of people attacking a person at MG Road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Jubilee Hills la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's a huge fire at warehouse. Please send fire brigade Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fire in parking lot at Gachibowli. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Periya thee mall la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Chain pudungipotan Park Street pakkam",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my office! Please send police Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at Andheri. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at railway station",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Lorry palanam adichidichu Karol Bagh main road la Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! colleague is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Auto rickshaw accident near MG Road. Driver is bleeding heavily",
+    "category": "accident",
+    "severity": 4
+  },
+  {
+    "text": "Fire! Fire at mosque area! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Big accident boss, auto adichidichu temple street pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at Connaught Place",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kidnapping attempt! A bus tried to take a child near hospital road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Yenakku help vendum! Car accident aayidichu Karol Bagh la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Avasarm! mother ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a van and bike near T Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at Anna Nagar. Thief ran towards back alley",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at Lajpat Nagar. They are very weak",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crash [shouting] ed into wall at Jubilee Hills Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my car! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's been a car accident on Bandra West. Someone is hurt badly",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a truck and scooter near Banjara Hills",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on main market! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Auto rickshaw accident near Karol Bagh. Driver is bleeding heavily",
+    "category": "accident",
+    "severity": 4
+  },
+  {
+    "text": "Smoke coming from office building at bus stand Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Smoke coming from apartment at Lajpat Nagar",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone is choking at hospital road. Please hurry Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu main market. Avasaram vaa Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu mosque area. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! grandmother's face drooping, can't speak properly Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on Lajpat Nagar. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu temple street la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on Brigade Road. Person is injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Old person fell down at Koramangala. Cannot move Kaayam aayi [siren sounds] dichu!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Yenakku help vendum! Car accident aayidichu Bandra West la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on main market. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at bus stand. Thief ran towards south",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu main market. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in mall Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kitchen fire got out of control at hospital road",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "A person fainted at bus stand. They seem not moving Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "En chain thirudipotaan Lajpat Nagar la",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Child having seizures at Andheri! Please hurry Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by two men on a bike. I'm scared Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at Banjara Hills. People trapped inside Very serious, come fast!",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Suspicious person with gun seen near railway station",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my office! Please send police Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, truck adichidichu near signal pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in office building Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Periya thee restaurant la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "En grandfather ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Need ambulance urgently! son is having severe chest pain Need immediate help!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Truck lost control and hit wall on temple street",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on Gachibowli! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Child having seizures at school road! Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my house! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! husband sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in warehouse",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's a huge fire at shop. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kitchen fire got out of control at school road",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Break in at office. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my shop! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Chain pudungipotan T Nagar pakkam",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at Bandra West. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu Park Street. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at Jubilee Hills. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Big accident boss, bus adichidichu Salt Lake pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Hit and run case on school road. Person is injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at Bandra West",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Anna Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at Lajpat Nagar. Thief ran towards back alley",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Forest fire spreading towards Banjara Hills. Need help Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Short circuit caused fire in godown Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Severe allergic reaction! grandfather's face swelling up",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Adichu kondirukaanga bus stand la. Bayama irukku Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Yenakku help vendum! Car accident aayidichu Brigade Road la Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee apartment la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into pole at Jubilee Hills",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Banjara Hills la. Bayama irukku Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! friend sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my car! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Andheri la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu MG Road main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Pregnant woman in labor at Bandra West! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Forest fire spreading towards Bandra West. Need help Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Domestic violence at Connaught Place. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu bus stand main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! grandmother is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's been a car accident on Karol Bagh. Multiple people affected",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone overdosed at highway. They are critical",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Electrical fire started in factory. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Gas cylinder vedichidichu Karol Bagh la. Fire brigade anuppunga Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Gas cylinder vedichidichu school road la. Fire brigade anuppunga Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fight broke out at Salt Lake. People have weapons Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Hit and run case on T Nagar. Someone needs help",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by a stranger. I'm scared",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in factory Romba mosam!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone stole my bag at railway station",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at temple street. They are critical",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Yenakku help vendum! Car accident aayidichu Bandra West la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone threatened me with a rod Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a car and lorry near Lajpat Nagar Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "En phone thirudipotaan Andheri la",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at Brigade Road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Andheri la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on church road! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Need ambulance urgently! friend is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fire! Fire at Karol Bagh! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "En bike thirudipotaan Bandra West la",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got h [shouting] it by a tempo near hospital road Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in restaurant. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Vandi ottu poyidichu near signal. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent Very urgent!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on T Nagar. Victim is on the road Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from school at highway Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on Gachibowli. Someone needs help",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on MG Road. Multiple people affected",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Old person fell down at Anna Nagar. Cannot move",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into wall at Anna Nagar Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into divider at mosque area",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Domestic v [background noise] iolence at Anna Nagar. Someone is getting hurt Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by two men on a bike. I'm scared",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee shop la. Avasaram vanga Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Thee! Thee pudichiruchu Koramangala la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fight broke out at MG Road. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! Jubilee Hills la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Child having seizures at Brigade Road! Please hurry Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone threatened me with a gun Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "My grandmother is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "There's a robbery happening at mosque  [muffled] area",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! Andheri la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee apartment la. Avasaram vanga Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Gas leak and fire at railway station. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Need ambulance urgently! father is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Kitchen fire got out of control at church road Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent Romba mosam!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Lorry palanam adichidichu Andheri main road la Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "En mother ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Periya thee warehouse la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into barricade at Salt Lake",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at Anna Nagar",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A lorry has overturned on T Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Severe allergic reaction! wife's face swelling up Bleeding heavily!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Group of people attacking a person at temple street",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "En wife ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into tree at school road Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on highway. Someone is hurt badly",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu Connaught Place main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Severe allergic reaction! daughter's face swelling up",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Truck lost control and hit wall on Karol Bagh",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Sugar patient, en mother mayangiduchu",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in office building",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on church road. Victim is on the road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at temple street. Vehicles burning Romba mosam!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Break in at apartment. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan T Nagar la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on MG Road. Need ambulance immediately Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on near signal! People trapped Multiple casualties!",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Old person fell down at Jubilee Hills. Cannot move Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Periya thee mall la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on railway station. Victim is on the road Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at Anna Nagar! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Please send help! A auto has overturned on Gachibowli",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at mosque area. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at temple street. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's a huge fire at godown. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Emergency! husband is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Pregnant woman in labor at Koramangala! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone stole my bag at school road Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on Anna Nagar. Multiple people affected Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious person with rod seen near temple street",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kidnapping attempt! A van tried to take a child near highway",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at Connaught Place. Please hurry Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in factory. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kidnapping attempt! A truck tried to take a child near school road Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on Gachibowli. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire  [traffic sounds] at Bandra West! The building is burning Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Multiple vehicle pile up on Banjara Hills. Need ambulance immediately Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en office la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at Brigade Road! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Prasava vali! hospital road la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Smoke coming from restaurant at mosque area Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Break in at apartment. Intruders still inside",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in apartment",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Prasava vali! hospital road la pregnant lady irukanga Kaayam aayidichu!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en car la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Group of people attacking a person at church road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Andheri",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at MG Road. Thief ran towards east",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum ur [background noise] gent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Please send help! A car has overturned on bus stand",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at Andheri. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Electrical fire started in mall. Spreading fast Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Break in at house. Intruders still inside Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a truck near school road Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! husband's face drooping, can't speak properly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Domestic violence at Brigade Road. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in restaurant. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fight broke out at hospital road. People have weapons Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from office building at main market",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Sugar patient, en son mayangiduchu",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Emergency! amma is not breathing properly Very serious, come fast!",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on highway. Person is injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at T Nagar! Workers might be trapped",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Truck lost control and hit footpath on Korama [phone breaking up] ngala",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu Brigade Road. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in godown. Spreading fast Romba mosam!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Emergency! grandfather is not breathing properly",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Someone stole my wallet at bus stand Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en shop la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on railway station. Need ambulance immediately Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on Jubilee Hills. People are injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu Park Street main road la",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Hit and run case on Banjara Hills. Person is injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at church road. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in factory. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone overdosed at T Nagar. They are not moving",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a truck near school road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into shop at Gachibowli",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en house la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at bus stand. They seem responsive but hurt Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Factory fire at church road! Workers might be trapped Multiple casualties!",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Forest fire spreading towards Karol Bagh. Need help",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into footpath at hospital road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Truck lost control and hit shop on hospital road Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Truck lost control and hit barricade on highway",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu highway la. Fire brigade anuppunga Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Pregnant woman in labor at Karol Bagh! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at highway. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Periya thee hospital la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Domestic violence at bus stand. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on railway station! People trapped",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Major collision between a bike and tempo near main market Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu Banjara Hills la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Big accident boss, truck adichidichu Salt Lake pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at Anna Nagar. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in hospital",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "En friend ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "There's a huge fire at school. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Smoke coming from warehouse at Karol Bagh",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Factory fire at Connaught Place! Workers might be trapped Saavu vandhurum!",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Short circuit caused fire in warehouse",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on highway. Person is injured Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en shop la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! appa sugar level dropped suddenly Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Kidnapping attempt! A lorry tried to take a child near Koramangala",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at Karol Bagh. Thief ran towards back alley",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Sugar patient, en grandmother mayangiduchu Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Stroke symptoms! grandfather's face drooping, can't speak properly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at Andheri. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee office building la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fire! Fire at Brigade Road! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Old person fell down at Connaught Place. Leg might be broken",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Truck lost control and hit wall on Karol Bagh Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into shop at school road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near Connaught Place. Driver is bleeding heavily",
+    "category": "accident",
+    "severity": 4
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "There's been a car accident on Park Street. Multiple people affected",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on Koramangala. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near hospital road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on school road. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at Park Street. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at Bandra West. Please hurry Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at highway! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Suspic [crowd noise] ious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "A person fainted at Connaught Place. They seem crying in pain",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at Bandra West. Someone is getting hurt Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near Anna Nagar. Driver is not moving",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a car and bike near Andheri",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan Connaught Place la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Pregnant woman in labor at Park Street! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A lorry has overturned on Banjara Hills",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Break in at apartment. Intruders still inside Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at Andheri. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Koramangala la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Someone overdosed at temple street. They are very weak",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at Bandra West. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Pregnant woman in labor at Connaught Place! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu Koramangala. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! son sugar level dropped suddenly Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! son is having severe chest pain Need immediate help!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan Gachibowli la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a tempo near Jubilee Hills Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu Bandra West la Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Stroke symptoms! father's face drooping, can't speak properly Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at bus stand. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at highway. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! colleague is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Major collision between a bike and bike near church road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone overdosed at highway. They are critical",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on railway station. Person is injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's been a car accident on Banjara Hills. Multiple people affected Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu Anna Nagar. Avasaram vaa Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on temple street. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my house! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Truck lost control and hit barricade on Brigade Road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at near signal! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on near signal. Victim is on the road Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, car adichidichu church road pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Child having seizures at Gachibowli! Please hurry Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone threatened me with a gun",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee mall la. Avasaram vanga Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "En laptop thirudipotaan near signal la",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near Jubilee Hills. Driver is critical",
+    "category": "accident",
+    "severity": 4
+  },
+  {
+    "text": "Domestic violence at Salt Lake. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, truck adichidichu railway station pakkam Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "My grandfather is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Truck lost control and hit tree on Gachibowli",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu school road la Severe situation!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Chain snatching happened at Bandra West. Thief ran towards east",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at school road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu T Nagar la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Thee! Thee pudichiruchu school road la Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone threatened me with a knife",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu church road la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Domestic violence at highway. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on Karol Bagh! People trapped Multiple casualties!",
+    "category": "accident",
+    "severity": 5
+  },
+  {
+    "text": "Someone stole my phone at Andheri Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on Anna Nagar! Many people hurt",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A auto has overturned on Connaught Place Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! hospital road la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en apartment la nuzhaindhurukkaan! Police anuppunga Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, auto adichidichu highway pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Electrical fire started in factory. Spreading fast",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone stole my bike at Anna Nagar",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on bus stand. Someone is hurt badly",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan Jubilee Hills la",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, van adichidichu Bandra West pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "My amma is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Periya thee factory la. Avasaram vanga Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone overdosed at school road. They are responsive but hurt",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A bus has overturned on Lajpat Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga ...uh... ",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Hit and run case on Connaught Place. Someone needs help",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain pudungipotan MG Road pakkam Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at Salt Lake. They seem crying in pain",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a lorry near Anna Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu railway station la. Fire brigade anuppunga Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Periya thee factory la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bus accident on Gachibowli! Many people hurt",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone stole my purse at temple street Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Periya thee office building la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Adichu kondirukaanga T Nagar la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Gas leak and fire at Karol Bagh. People trapped inside",
+    "category": "fire",
+    "severity": 5
+  },
+  {
+    "text": "Group of people attacking a person at mosque area",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at hospital road. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fight broke out at mosque area. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's a huge fire at office building. Please send fire brigade Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Old person fell down at hospital road. Cannot move Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Diabetic emergency! neighbor sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! amma is having severe chest pain",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Hit and run case on Banjara Hills. Person is injured Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen fire got out of control at Salt Lake",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Avasarm! son ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "En son ku heart attack varudhu. Ambulance anuppunga It's very critical!",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Someone threatened me with a knife",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on T Nagar. Need ambulance immediately Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at near signal. Thief ran towards north",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in hospital",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Please send help! A scooter has overturned on Bandra West",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at Bandra West. They are unconscious",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga highway la. Bayama irukku",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone threatened me with a stick",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, scooter adichidichu hospital road pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in restaurant Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "En purse thirudipotaan Gachibowli la Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "En chain thirudipotaan Lajpat Nagar la Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Lajpat Nagar la. Bayama irukku Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, van adichidichu Connaught Place pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into divider at Salt Lake",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Severe alle please please please rgic reaction! father's face swelling up",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near main market Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Child having seizures at Andheri! Please hurry Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Bus accident on Salt Lake! Many people hurt Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at Jubilee Hills. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fire! Fire at Connaught Place! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Group of people attacking a person at T Nagar",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "My colleague is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Auto rickshaw accident near Park Street. Driver is not moving",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Avasarm! amma ku moochu vidamudiyala",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu mosque area la. Fire brigade anuppunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fight broke out at mosque area. People have weapons Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on main market. Need ambulance immediately Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a scooter near Brigade Road Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at mosque area. They seem unconscious",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Severe allergic reaction! appa's face swelling up Romba mosam!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious person with knife seen near school road Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kidnapping attempt! A truck tried to take a child near Connaught Place",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Ratham nilkala, kaayam perisu. Help pannunga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Thirudan en apartment la nuzhaindhurukkaan! Police anuppunga",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Kidnapping attempt! A scooter tried to take a child near MG Road Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Sugar patient, en friend mayangiduchu Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Banjara Hills la. Bayama irukku Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! Connaught Place la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Group of people attacking a person at highway",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "En appa ku heart attack varudhu. Ambulance anuppunga",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Kitchen la thee pudich [wind noise] iruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Thee! Thee pudichiruchu Gachibowli la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Andheri Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "En bike thirudipotaan highway la",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at Jubilee Hills. Thief ran towards main road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is breaking into my apartment! Please send police",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Severe allergic reaction! grandmother's face swelling up Need immediate help!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Kudumba sanda nadakudhu. Yaaravathu adikuranga Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone is choking at Banjara Hills. Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at bus stand. They are unconscious",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Smoke coming from school at MG Road",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Periya thee warehouse la. Avasaram vanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "A bike rider got hit by a lorry near railway station",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at hospital road! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fight broke out at hospital road. People have weapons",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Oru aal mayangi vizhundhaan Jubilee Hills la Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Auto rickshaw accident near railway station. Driver is unconscious Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Gachibowli la. Bayama irukku Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in mall",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Multiple vehicle pile up on MG Road. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Hit and run case on Salt Lake. Person is injured",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Pregnant woman in labor at Connaught Place! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on Park Street. Need ambulance immediately",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone threatened me with a stick Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's a huge fire at mall. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kitchen fire got out of control at hospital road",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Periya thee warehouse la. Avasaram vanga Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "There's a robbery happening at Anna Nagar Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a bus near Anna Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious person with knife seen near railway station",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu MG Road. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Gas cylinder vedichidichu bus stand la. Fire brigade anuppunga Very urgent!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Vayiru vali romba adhigam. Hospital poganum urgent Need immediate help!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious person with gun seen near school road Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Truck lost control and hit barricade on highway Injured!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "My grandmother is having a heart attack! Please send ambulance",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Child having seizures at Park Street! Please hurry",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious person with rod seen near Andheri Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu MG Road la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Prasava vali! near signal la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a van near T Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kitchen la thee pudichiruchu. Help pannunga Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Suspicious person with knife seen near Koramangala Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "I'm being followed by a stranger. I'm scared Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Someone collapsed at Salt Lake. They are bleeding heavily",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Kitchen fire got out of control at Andheri",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone stole my phone at MG Road Kaayam aayidichu!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a lorry and van near mosque area Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "En laptop thirudipotaan main market la",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Chain pudungipotan mosque area pakkam Please hurry!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious aal irukaan bayama irukku. Knife vachirukaan",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Diabetic emergency! father sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu Need immediate help!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Need ambulance urgently! son is having severe chest pain Need immediate help!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "There's a robbery happening at MG Road Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Need ambulance urgently! husband is having severe chest pain Very urgent!",
+    "category": "medical",
+    "severity": 4
+  },
+  {
+    "text": "Building full puhai varudhu. Yaaravathu ullae irukaanga",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Kitchen fire got out of control at Lajpat Nagar",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Adichu kondirukaanga school road la. Bayama irukku Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Multiple vehicle pile up on hospital road. Need ambulance immediately Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "A person fainted at railway station. They seem crying in pain",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! Anna Nagar la pregnant lady irukanga Injured!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Lorry palanam adichidichu Anna Nagar main road la Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Kidnapping attempt! A tempo tried to take a child near temple street",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Chain pudungipotan Lajpat Nagar pakkam",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Please send help! A bus has overturned on Karol Bagh",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Vandi ottu poyidichu Koramangala. Avasaram vaa",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a van and van near Connaught Place",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Bike aal keezhe vizhundhutan near Banjara Hills",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "En laptop thirudipotaan hospital road la Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Pregnant woman in labor at Anna Nagar! Need immediate help",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Emergency! husband is not breathing properly Multiple casualties!",
+    "category": "medical",
+    "severity": 5
+  },
+  {
+    "text": "Vandi ottu poyidichu T Nagar. Avasaram vaa Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Suspicious person with blade seen near Connaught Place",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at Salt Lake. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Prasava vali! mosque area la pregnant lady irukanga",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Fire in parking lot at near signal. Vehicles burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Diabetic emergency! grandfather sugar level dropped suddenly",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "There's been a car accident on Lajpat Nagar. People are injured Please hurry!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Major collision between a truck and bus near Park Street Need help!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Someone threatened me with a rod",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider got hit by a bike near Lajpat Nagar",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at railway station. Thief ran towards back alley",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Accident reported! Vehicle crashed into barricade at Connaught Place Kaayam aayidichu!",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "There's a huge fire at apartment. Please send fire brigade",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Short circuit caused fire in hospital",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Child having seizures at highway! Please hurry Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Prasava vali! Anna Nagar la pregnant lady irukanga Need help!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Domestic violence at Anna Nagar. Someone is getting hurt",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Avasarm! colleague ku moochu vidamudiyala Kaayam aayidichu!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Gas cylinder vedichidichu Jubilee Hills la. Fire brigade anuppunga Bleeding heavily!",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Someone stole my purse at bus stand",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Big accident boss, car adichidichu near signal pakkam",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "A bike rider g [unclear] ot hit by a tempo near church road",
+    "category": "accident",
+    "severity": 3
+  },
+  {
+    "text": "Sugar patient, en amma mayangiduchu Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "Thee! Thee pudichiruchu main market la",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "I'm being followed by unknown person. I'm scared Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Chain snatching happened at school road. Thief ran towards main road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at near signal Need help!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Short circuit caused fire in office building",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Child having seizures at hospital road! Please hurry Please hurry!",
+    "category": "medical",
+    "severity": 3
+  },
+  {
+    "text": "There's a robbery happening at hospital road",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Adichu kondirukaanga Brigade Road la. Bayama irukku Injured!",
+    "category": "crime",
+    "severity": 3
+  },
+  {
+    "text": "Fire! Fire at Brigade Road! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Fire! Fire at Jubilee Hills! The building is burning",
+    "category": "fire",
+    "severity": 4
+  },
+  {
+    "text": "Current short aagidichu, thee padichu viruchu",
+    "category": "fire",
+    "severity": 4
+  }
+]

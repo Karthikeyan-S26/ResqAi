@@ -1,0 +1,21 @@
+{
+  "trained_at": "2026-02-14T11:02:46.127723",
+  "training_method": "whisper_round_trip",
+  "total_samples": 120,
+  "whisper_samples": 120,
+  "category_accuracy": 0.7083333333333334,
+  "severity_accuracy": 0.7083333333333334,
+  "categories": [
+    "fire",
+    "crime",
+    "accident",
+    "medical"
+  ],
+  "severity_levels": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

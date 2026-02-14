@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAPID-100 | Emergency Triage System</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">🚨</span>
+                <span class="logo-text">RAPID-100</span>
+                <span class="logo-badge">AI Triage</span>
+            </div>
+            <div class="header-stats" id="headerStats">
+                <div class="stat-item">
+                    <span class="stat-value" id="totalCalls">10</span>
+                    <span class="stat-label">Total Calls</span>
+                </div>
+                <div class="stat-item critical">
+                    <span class="stat-value" id="criticalCalls">6</span>
+                    <span class="stat-label">Critical</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value" id="todayCalls">10</span>
+                    <span class="stat-label">Today</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Left Panel: Input & Processing -->
+        <section class="panel input-panel">
+            <h2 class="panel-title">📞 New Emergency Call</h2>
+            
+            <!-- Input Tabs -->
+            <div class="input-tabs">
+                <button class="tab-btn active" data-tab="audio">🎙️ Audio Upload</button>
+                <button class="tab-btn" data-tab="text">📝 Text Input</button>
+                <button class="tab-btn" data-tab="record">🔴 Record</button>
+            </div>
+
+            <!-- Audio Upload Tab -->
+            <div class="tab-content active" id="audioTab">
+                <div class="upload-zone" id="uploadZone">
+                    <input type="file" id="audioInput" accept="audio/*" hidden>
+                    <div class="upload-icon">🎵</div>
+                    <p class="upload-text">Drop audio file here or click to upload</p>
+                    <p class="upload-hint">Supports: WAV, MP3, OGG, FLAC, M4A, WebM</p>
+                </div>
+                <div class="file-info" id="fileInfo" style="display: none;">
+                    <span class="file-name" id="fileName"></span>
+                    <button class="btn-clear" id="clearFile">✕</button>
+                </div>
+            </div>
+
+            <!-- Text Input Tab -->
+            <div class="tab-content" id="textTab">
+                <textarea 
+                    id="textInput" 
+                    class="text-input"
+                    placeholder="Enter emergency call transcript...&#10;&#10;Example: There's been an accident on MG Road! A car hit a bike, the rider is bleeding heavily!"
+                    rows="6"
+                ></textarea>
+            </div>
+
+            <!-- Record Tab -->
+            <div class="tab-content" id="recordTab">
+                <div class="record-container">
+                    <button class="record-btn" id="recordBtn">
+                        <span class="record-icon">🎙️</span>
+                        <span class="record-text">Start Recording</span>
+                    </button>
+                    <div class="record-status" id="recordStatus"></div>
+                    <div class="record-timer" id="recordTimer">00:00</div>
+                </div>
+            </div>
+
+            <!-- Process Button -->
+            <button class="btn-process" id="processBtn">
+                <span class="btn-icon">⚡</span>
+                <span class="btn-text">Process Emergency</span>
+            </button>
+
+            <!-- Processing Status -->
+            <div class="processing-status" id="processingStatus" style="display: none;">
+                <div class="spinner"></div>
+                <span id="statusText">Processing...</span>
+            </div>
+        </section>
+
+        <!-- Center Panel: Results -->
+        <section class="panel results-panel" id="resultsPanel">
+            <h2 class="panel-title">🎯 Triage Result</h2>
+            
+            <div class="no-result" id="noResult">
+                <div class="no-result-icon">📋</div>
+                <p>Process an emergency call to see triage results</p>
+            </div>
+
+            <div class="result-container" id="resultContainer" style="display: none;">
+                <!-- Severity Badge -->
+                <div class="severity-badge" id="severityBadge">
+                    <span class="severity-level" id="severityLevel">5</span>
+                    <span class="severity-label" id="severityLabel">Critical</span>
+                </div>
+
+                <!-- Category Card -->
+                <div class="result-card category-card">
+                    <h3>🏷️ Emergency Type</h3>
+                    <div class="category-value" id="categoryValue">MEDICAL</div>
+                    <div class="confidence-bar">
+                        <div class="confidence-fill" id="confidenceFill"></div>
+                    </div>
+                    <span class="confidence-text" id="confidenceText">95% confidence</span>
+                </div>
+
+                <!-- Transcript Card -->
+                <div class="result-card transcript-card">
+                    <h3>📝 Transcript</h3>
+                    <p class="transcript-text" id="transcriptText"></p>
+                </div>
+
+                <!-- Routing Card -->
+                <div class="result-card routing-card">
+                    <h3>🚨 Department Routing</h3>
+                    <div class="departments" id="departments"></div>
+                    <div class="response-time" id="responseTime">
+                        <span class="time-icon">⏱️</span>
+                        <span class="time-text">Expected response: <strong>5-10 mins</strong></span>
+                    </div>
+                </div>
+
+                <!-- Actions -->
+                <div class="result-actions">
+                    <button class="btn-action dispatch" id="dispatchBtn">
+                        📡 Dispatch Now
+                    </button>
+                    <button class="btn-action secondary" id="newCallBtn">
+                        ➕ New Call
+                    </button>
+                </div>
+
+                <!-- Triage ID -->
+                <div class="triage-id" id="triageId"></div>
+            </div>
+        </section>
+
+        <!-- Right Panel: Call History -->
+        <section class="panel history-panel">
+            <h2 class="panel-title">📊 Recent Calls</h2>
+            
+            <!-- Filters -->
+            <div class="history-filters">
+                <select id="filterStatus" class="filter-select">
+                    <option value="">All Status</option>
+                    <option value="new">New</option>
+                    <option value="dispatched">Dispatched</option>
+                    <option value="resolved">Resolved</option>
+                </select>
+                <select id="filterSeverity" class="filter-select">
+                    <option value="">All Severity</option>
+                    <option value="5">Critical (5)</option>
+                    <option value="4">Severe (4+)</option>
+                    <option value="3">High (3+)</option>
+                </select>
+            </div>
+
+            <!-- Call List -->
+            <div class="call-list" id="callList">
+                <!-- Calls will be dynamically added here -->
+            </div>
+
+            <!-- Refresh Button -->
+            <button class="btn-refresh" id="refreshBtn">
+                🔄 Refresh
+            </button>
+        </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span class="toast-icon" id="toastIcon">✅</span>
+        <span class="toast-message" id="toastMessage"></span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

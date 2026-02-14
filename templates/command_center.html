@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAPID-100 Command Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+            --critical-color: #dc3545;
+            --severe-color: #fd7e14;
+            --medium-color: #ffc107;
+            --low-color: #28a745;
+            --minimal-color: #6c757d;
+        }
+        
+        body {
+            background: #1a1a2e;
+            color: #eee;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #16213e 0%, #0f3460 100%);
+            padding: 1rem 2rem;
+            border-bottom: 2px solid #e94560;
+            box-shadow: 0 2px 20px rgba(233, 69, 96, 0.3);
+        }
+        
+        .emergency-number {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #e94560;
+            text-shadow: 0 0 10px rgba(233, 69, 96, 0.5);
+        }
+        
+        .stats-card {
+            background: linear-gradient(145deg, #16213e, #1a1a2e);
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid #0f3460;
+            transition: transform 0.2s;
+        }
+        
+        .stats-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .stats-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+        
+        .stats-critical { color: var(--critical-color); }
+        .stats-severe { color: var(--severe-color); }
+        .stats-medium { color: var(--medium-color); }
+        .stats-normal { color: var(--low-color); }
+        
+        .queue-container {
+            background: #16213e;
+            border-radius: 12px;
+            border: 1px solid #0f3460;
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+        
+        .queue-header {
+            background: #0f3460;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            border-radius: 12px 12px 0 0;
+        }
+        
+        .call-card {
+            background: #1a1a2e;
+            border-radius: 8px;
+            margin: 0.5rem;
+            padding: 1rem;
+            border-left: 4px solid;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .call-card:hover {
+            background: #252547;
+            transform: translateX(5px);
+        }
+        
+        .call-card.severity-5 { border-left-color: var(--critical-color); }
+        .call-card.severity-4 { border-left-color: var(--severe-color); }
+        .call-card.severity-3 { border-left-color: var(--medium-color); }
+        .call-card.severity-2 { border-left-color: var(--low-color); }
+        .call-card.severity-1 { border-left-color: var(--minimal-color); }
+        
+        .severity-badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .severity-5 .severity-badge { background: var(--critical-color); color: white; }
+        .severity-4 .severity-badge { background: var(--severe-color); color: white; }
+        .severity-3 .severity-badge { background: var(--medium-color); color: black; }
+        .severity-2 .severity-badge { background: var(--low-color); color: white; }
+        .severity-1 .severity-badge { background: var(--minimal-color); color: white; }
+        
+        .emergency-type {
+            font-size: 0.9rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+        
+        .type-accident { background: #fd7e14; }
+        .type-fire { background: #dc3545; }
+        .type-medical { background: #0dcaf0; }
+        .type-crime { background: #6f42c1; }
+        .type-unknown { background: #6c757d; }
+        
+        .dispatch-panel {
+            background: #16213e;
+            border-radius: 12px;
+            border: 1px solid #0f3460;
+            padding: 1rem;
+        }
+        
+        .dispatch-item {
+            background: #1a1a2e;
+            border-radius: 6px;
+            padding: 0.75rem;
+            margin-bottom: 0.5rem;
+            border-left: 3px solid #28a745;
+        }
+        
+        .caller-popup {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #16213e;
+            border-radius: 16px;
+            padding: 2rem;
+            border: 2px solid #e94560;
+            z-index: 1000;
+            min-width: 400px;
+            display: none;
+            box-shadow: 0 0 50px rgba(233, 69, 96, 0.5);
+        }
+        
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 999;
+            display: none;
+        }
+        
+        .ai-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.7rem;
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(233, 69, 96, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(233, 69, 96, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(233, 69, 96, 0); }
+        }
+        
+        .simulate-btn {
+            background: linear-gradient(135deg, #e94560 0%, #0f3460 100%);
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+        
+        .simulate-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .live-indicator {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background: #28a745;
+            border-radius: 50%;
+            margin-right: 8px;
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+        
+        .scrollbar-custom::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .scrollbar-custom::-webkit-scrollbar-track {
+            background: #1a1a2e;
+        }
+        
+        .scrollbar-custom::-webkit-scrollbar-thumb {
+            background: #0f3460;
+            border-radius: 4px;
+        }
+        
+        .map-placeholder {
+            background: #0f3460;
+            border-radius: 8px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+        
+        /* Recording styles */
+        .recording-indicator {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            background: rgba(220, 53, 69, 0.1);
+            border-radius: 8px;
+            border: 1px solid rgba(220, 53, 69, 0.3);
+        }
+        
+        .recording-dot {
+            width: 16px;
+            height: 16px;
+            background: #dc3545;
+            border-radius: 50%;
+            margin-right: 12px;
+            animation: recordPulse 1s infinite;
+        }
+        
+        @keyframes recordPulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.7; }
+        }
+        
+        .recording-time {
+            font-size: 1.5rem;
+            font-weight: bold;
+            font-family: monospace;
+            color: #dc3545;
+        }
+        
+        #recordBtn {
+            min-width: 200px;
+            transition: all 0.3s;
+        }
+        
+        #recordBtn.recording {
+            background: #dc3545;
+            animation: recordingGlow 1.5s infinite;
+        }
+        
+        @keyframes recordingGlow {
+            0%, 100% { box-shadow: 0 0 5px rgba(220, 53, 69, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(220, 53, 69, 0.8); }
+        }
+        
+        #audioPreview {
+            background: #1a1a2e;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header d-flex justify-content-between align-items-center">
+        <div>
+            <h1 class="mb-0">
+                <i class="bi bi-shield-fill-exclamation me-2"></i>
+                RAPID-100 Command Center
+            </h1>
+            <small class="text-secondary">AI Emergency Response Platform</small>
+        </div>
+        <div class="text-end">
+            <div class="emergency-number">
+                <i class="bi bi-telephone-fill me-2"></i>
+                <span id="emergencyNumber">8939533725</span>
+            </div>
+            <small><span class="live-indicator"></span>LIVE - Auto Refresh: 3s</small>
+        </div>
+    </div>
+
+    <div class="container-fluid p-4">
+        <!-- Stats Row -->
+        <div class="row mb-4">
+            <div class="col-md-2">
+                <div class="stats-card text-center">
+                    <div class="stats-value stats-critical" id="statsCritical">0</div>
+                    <div class="text-secondary">Critical</div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="stats-card text-center">
+                    <div class="stats-value stats-severe" id="statsSevere">0</div>
+                    <div class="text-secondary">Severe</div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="stats-card text-center">
+                    <div class="stats-value stats-medium" id="statsQueued">0</div>
+                    <div class="text-secondary">In Queue</div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="stats-card text-center">
+                    <div class="stats-value stats-normal" id="statsDispatched">0</div>
+                    <div class="text-secondary">Dispatched Today</div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="stats-card text-center">
+                    <div class="stats-value" style="color: #667eea;" id="statsAIHandled">0</div>
+                    <div class="text-secondary">AI Handled</div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="stats-card text-center">
+                    <div class="stats-value" id="statsToday">0</div>
+                    <div class="text-secondary">Today's Total</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Priority Queue -->
+            <div class="col-md-6">
+                <div class="queue-container scrollbar-custom">
+                    <div class="queue-header d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0">
+                            <i class="bi bi-list-ol me-2"></i>
+                            Priority Queue
+                        </h5>
+                        <button class="simulate-btn" onclick="simulateCall()">
+                            <i class="bi bi-telephone-plus me-1"></i>
+                            Simulate Call
+                        </button>
+                    </div>
+                    <div id="queueList" class="p-2">
+                        <!-- Calls will be loaded here -->
+                        <div class="text-center text-secondary py-5">
+                            <i class="bi bi-inbox fs-1"></i>
+                            <p>No calls in queue</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dispatch Panel & Call Details -->
+            <div class="col-md-6">
+                <!-- Selected Call Details -->
+                <div class="dispatch-panel mb-3" id="callDetailsPanel" style="display: none;">
+                    <h5 class="mb-3">
+                        <i class="bi bi-info-circle me-2"></i>
+                        Call Details
+                    </h5>
+                    <div id="callDetails">
+                        <!-- Selected call details will appear here -->
+                    </div>
+                </div>
+
+                <!-- Recent Dispatches -->
+                <div class="dispatch-panel">
+                    <h5 class="mb-3">
+                        <i class="bi bi-send-check me-2"></i>
+                        Recent Dispatch Actions
+                    </h5>
+                    <div id="dispatchList" style="max-height: 300px; overflow-y: auto;" class="scrollbar-custom">
+                        <!-- Dispatches will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Voice Recording Section -->
+                <div class="dispatch-panel mt-3" id="voiceRecordingPanel">
+                    <h5 class="mb-3">
+                        <i class="bi bi-mic me-2"></i>
+                        Record Emergency Call
+                    </h5>
+                    <div class="text-center">
+                        <div id="recordingStatus" class="mb-3">
+                            <span class="badge bg-secondary">Ready to Record</span>
+                        </div>
+                        <div id="recordingWaveform" class="mb-3" style="display: none;">
+                            <div class="recording-indicator">
+                                <span class="recording-dot"></span>
+                                <span class="recording-time" id="recordingTime">00:00</span>
+                            </div>
+                        </div>
+                        <div class="input-group mb-3">
+                            <input type="text" id="voiceCallerNumber" class="form-control bg-dark text-light border-secondary" 
+                                   placeholder="Caller Number (optional)">
+                        </div>
+                        <button class="btn btn-danger btn-lg px-4" id="recordBtn" onclick="toggleRecording()">
+                            <i class="bi bi-mic-fill me-2" id="recordIcon"></i>
+                            <span id="recordBtnText">Start Recording</span>
+                        </button>
+                        <div id="audioPlayback" class="mt-3" style="display: none;">
+                            <audio id="audioPreview" controls class="w-100 mb-2"></audio>
+                            <button class="btn btn-success me-2" onclick="submitAudioCall()">
+                                <i class="bi bi-send me-1"></i> Submit Call
+                            </button>
+                            <button class="btn btn-outline-secondary" onclick="clearRecording()">
+                                <i class="bi bi-trash me-1"></i> Discard
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manual Input -->
+                <div class="dispatch-panel mt-3">
+                    <h5 class="mb-3">
+                        <i class="bi bi-keyboard me-2"></i>
+                        Text Input (Alternative)
+                    </h5>
+                    <div class="input-group mb-2">
+                        <input type="text" id="callerNumberInput" class="form-control bg-dark text-light border-secondary" 
+                               placeholder="Caller Number (optional)">
+                    </div>
+                    <div class="input-group">
+                        <textarea id="emergencyInput" class="form-control bg-dark text-light border-secondary" 
+                                  placeholder="Enter emergency transcript..." rows="3"></textarea>
+                    </div>
+                    <button class="btn btn-danger w-100 mt-2" onclick="submitManualCall()">
+                        <i class="bi bi-exclamation-triangle me-2"></i>
+                        Process Emergency
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call History -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="dispatch-panel">
+                    <h5 class="mb-3">
+                        <i class="bi bi-clock-history me-2"></i>
+                        Call History
+                    </h5>
+                    <div class="table-responsive">
+                        <table class="table table-dark table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Call ID</th>
+                                    <th>Time</th>
+                                    <th>Caller</th>
+                                    <th>Type</th>
+                                    <th>Severity</th>
+                                    <th>Status</th>
+                                    <th>AI</th>
+                                </tr>
+                            </thead>
+                            <tbody id="historyTable">
+                                <!-- History will be loaded here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Caller Profile Popup -->
+    <div class="popup-overlay" id="popupOverlay" onclick="hideCallerPopup()"></div>
+    <div class="caller-popup" id="callerPopup">
+        <button class="btn btn-outline-danger btn-sm position-absolute" style="top: 10px; right: 10px;" 
+                onclick="hideCallerPopup()">
+            <i class="bi bi-x"></i>
+        </button>
+        <h4><i class="bi bi-person-circle me-2"></i>Caller Profile</h4>
+        <hr>
+        <div id="callerProfileContent">
+            <!-- Profile content will be loaded here -->
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Global state
+        let selectedCallId = null;
+        let refreshInterval = null;
+        
+        // Audio recording state
+        let mediaRecorder = null;
+        let audioChunks = [];
+        let recordedBlob = null;
+        let isRecording = false;
+        let recordingStartTime = null;
+        let recordingTimer = null;
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            loadDashboard();
+            loadHistory();
+            
+            // Auto-refresh every 3 seconds
+            refreshInterval = setInterval(() => {
+                loadDashboard();
+            }, 3000);
+            
+            // Check for microphone support
+            if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+                document.getElementById('recordingStatus').innerHTML = 
+                    '<span class="badge bg-warning">Microphone not supported in this browser</span>';
+                document.getElementById('recordBtn').disabled = true;
+            }
+        });
+        
+        // Toggle recording
+        async function toggleRecording() {
+            if (isRecording) {
+                stopRecording();
+            } else {
+                await startRecording();
+            }
+        }
+        
+        // Start recording
+        async function startRecording() {
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                
+                mediaRecorder = new MediaRecorder(stream);
+                audioChunks = [];
+                
+                mediaRecorder.ondataavailable = (event) => {
+                    if (event.data.size > 0) {
+                        audioChunks.push(event.data);
+                    }
+                };
+                
+                mediaRecorder.onstop = () => {
+                    recordedBlob = new Blob(audioChunks, { type: 'audio/wav' });
+                    const audioUrl = URL.createObjectURL(recordedBlob);
+                    document.getElementById('audioPreview').src = audioUrl;
+                    document.getElementById('audioPlayback').style.display = 'block';
+                    
+                    // Stop all tracks
+                    stream.getTracks().forEach(track => track.stop());
+                };
+                
+                mediaRecorder.start();
+                isRecording = true;
+                recordingStartTime = Date.now();
+                
+                // Update UI
+                document.getElementById('recordBtn').classList.add('recording');
+                document.getElementById('recordIcon').className = 'bi bi-stop-fill me-2';
+                document.getElementById('recordBtnText').textContent = 'Stop Recording';
+                document.getElementById('recordingStatus').innerHTML = 
+                    '<span class="badge bg-danger">Recording...</span>';
+                document.getElementById('recordingWaveform').style.display = 'block';
+                document.getElementById('audioPlayback').style.display = 'none';
+                
+                // Start timer
+                recordingTimer = setInterval(updateRecordingTime, 100);
+                
+            } catch (error) {
+                console.error('Error starting recording:', error);
+                document.getElementById('recordingStatus').innerHTML = 
+                    '<span class="badge bg-danger">Error: ' + error.message + '</span>';
+            }
+        }
+        
+        // Stop recording
+        function stopRecording() {
+            if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+                mediaRecorder.stop();
+            }
+            
+            isRecording = false;
+            clearInterval(recordingTimer);
+            
+            // Update UI
+            document.getElementById('recordBtn').classList.remove('recording');
+            document.getElementById('recordIcon').className = 'bi bi-mic-fill me-2';
+            document.getElementById('recordBtnText').textContent = 'Start Recording';
+            document.getElementById('recordingStatus').innerHTML = 
+                '<span class="badge bg-success">Recording complete - Review below</span>';
+            document.getElementById('recordingWaveform').style.display = 'none';
+        }
+        
+        // Update recording time display
+        function updateRecordingTime() {
+            if (!recordingStartTime) return;
+            const elapsed = Math.floor((Date.now() - recordingStartTime) / 1000);
+            const minutes = Math.floor(elapsed / 60).toString().padStart(2, '0');
+            const seconds = (elapsed % 60).toString().padStart(2, '0');
+            document.getElementById('recordingTime').textContent = minutes + ':' + seconds;
+        }
+        
+        // Submit audio call
+        async function submitAudioCall() {
+            if (!recordedBlob) {
+                alert('No recording to submit');
+                return;
+            }
+            
+            const formData = new FormData();
+            formData.append('audio', recordedBlob, 'emergency_call.wav');
+            
+            const callerNumber = document.getElementById('voiceCallerNumber').value.trim();
+            if (callerNumber) {
+                formData.append('caller_number', callerNumber);
+            }
+            
+            document.getElementById('recordingStatus').innerHTML = 
+                '<span class="badge bg-info">Processing audio...</span>';
+            
+            try {
+                const response = await fetch('/api/call-center/intake/audio', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    document.getElementById('recordingStatus').innerHTML = 
+                        '<span class="badge bg-success">Call processed: ' + data.category + 
+                        ' (Severity: ' + data.severity + ')</span>';
+                    clearRecording();
+                    loadDashboard();
+                    loadHistory();
+                } else {
+                    document.getElementById('recordingStatus').innerHTML = 
+                        '<span class="badge bg-danger">Error: ' + data.error + '</span>';
+                }
+            } catch (error) {
+                console.error('Error submitting audio:', error);
+                document.getElementById('recordingStatus').innerHTML = 
+                    '<span class="badge bg-danger">Error submitting call</span>';
+            }
+        }
+        
+        // Clear recording
+        function clearRecording() {
+            recordedBlob = null;
+            audioChunks = [];
+            document.getElementById('audioPlayback').style.display = 'none';
+            document.getElementById('audioPreview').src = '';
+            document.getElementById('recordingStatus').innerHTML = 
+                '<span class="badge bg-secondary">Ready to Record</span>';
+            document.getElementById('voiceCallerNumber').value = '';
+        }
+
+        // Load dashboard data
+        async function loadDashboard() {
+            try {
+                const response = await fetch('/api/call-center/dashboard');
+                const data = await response.json();
+                
+                if (data.success) {
+                    updateStats(data.stats);
+                    updateQueue(data.queue);
+                    updateDispatches(data.recent_dispatches);
+                    
+                    document.getElementById('emergencyNumber').textContent = data.emergency_number;
+                }
+            } catch (error) {
+                console.error('Error loading dashboard:', error);
+            }
+        }
+
+        // Update statistics
+        function updateStats(stats) {
+            document.getElementById('statsCritical').textContent = stats.by_severity?.[5] || 0;
+            document.getElementById('statsSevere').textContent = stats.by_severity?.[4] || 0;
+            document.getElementById('statsQueued').textContent = stats.total_queued || 0;
+            document.getElementById('statsDispatched').textContent = stats.dispatched_today || 0;
+            document.getElementById('statsAIHandled').textContent = stats.ai_handled || 0;
+            document.getElementById('statsToday').textContent = stats.today_total || 0;
+        }
+
+        // Update queue display
+        function updateQueue(queue) {
+            const container = document.getElementById('queueList');
+            
+            if (!queue || queue.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center text-secondary py-5">
+                        <i class="bi bi-inbox fs-1"></i>
+                        <p>No calls in queue</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = queue.map((call, index) => `
+                <div class="call-card severity-${call.severity} ${call.severity >= 4 ? 'pulse-animation' : ''}" 
+                     onclick="selectCall('${call.call_id}')">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                        <div>
+                            <span class="emergency-type type-${call.emergency_type || 'unknown'}">
+                                ${call.emergency_type || 'Unknown'}
+                            </span>
+                            ${call.ai_handled ? '<span class="ai-badge ms-2"><i class="bi bi-robot"></i> AI</span>' : ''}
+                        </div>
+                        <span class="severity-badge">${call.severity_label || 'Unknown'}</span>
+                    </div>
+                    <div class="mb-2">
+                        <strong class="text-light">#${index + 1}</strong>
+                        <small class="text-secondary ms-2">${call.call_id}</small>
+                    </div>
+                    <div class="text-secondary small mb-2" style="max-height: 40px; overflow: hidden;">
+                        "${call.transcript?.substring(0, 100) || 'No transcript'}..."
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="badge bg-secondary" onclick="showCallerPopup('${call.caller_number}'); event.stopPropagation();">
+                            <i class="bi bi-telephone me-1"></i>
+                            ${call.caller_number}
+                        </span>
+                        <small class="text-secondary">${formatTime(call.timestamp)}</small>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Update dispatches
+        function updateDispatches(dispatches) {
+            const container = document.getElementById('dispatchList');
+            
+            if (!dispatches || dispatches.length === 0) {
+                container.innerHTML = '<p class="text-secondary text-center">No recent dispatches</p>';
+                return;
+            }
+
+            container.innerHTML = dispatches.slice(0, 10).map(dispatch => `
+                <div class="dispatch-item">
+                    <div class="d-flex justify-content-between">
+                        <strong>${dispatch.department?.toUpperCase() || 'DEPT'}</strong>
+                        <small class="text-secondary">${formatTime(dispatch.timestamp)}</small>
+                    </div>
+                    <small class="text-secondary">${dispatch.action}</small>
+                    <div><small class="text-info">Call: ${dispatch.call_id}</small></div>
+                </div>
+            `).join('');
+        }
+
+        // Load call history
+        async function loadHistory() {
+            try {
+                const response = await fetch('/api/call-center/history?limit=20');
+                const data = await response.json();
+                
+                if (data.success) {
+                    updateHistoryTable(data.history);
+                }
+            } catch (error) {
+                console.error('Error loading history:', error);
+            }
+        }
+
+        // Update history table
+        function updateHistoryTable(history) {
+            const tbody = document.getElementById('historyTable');
+            
+            if (!history || history.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="7" class="text-center text-secondary">No call history</td></tr>';
+                return;
+            }
+
+            tbody.innerHTML = history.map(call => `
+                <tr onclick="selectCall('${call.call_id}')" style="cursor: pointer;">
+                    <td><small>${call.call_id}</small></td>
+                    <td>${formatTime(call.timestamp)}</td>
+                    <td>
+                        <span class="badge bg-secondary" onclick="showCallerPopup('${call.caller_number}'); event.stopPropagation();">
+                            ${call.caller_number}
+                        </span>
+                    </td>
+                    <td><span class="emergency-type type-${call.emergency_type || 'unknown'}">${call.emergency_type || '?'}</span></td>
+                    <td><span class="badge ${getSeverityClass(call.severity)}">${call.severity_label || call.severity}</span></td>
+                    <td><span class="badge ${getStatusClass(call.status)}">${call.status}</span></td>
+                    <td>${call.ai_handled ? '<i class="bi bi-robot text-info"></i>' : '-'}</td>
+                </tr>
+            `).join('');
+        }
+
+        // Select a call to view details
+        async function selectCall(callId) {
+            selectedCallId = callId;
+            
+            try {
+                const response = await fetch(`/api/call-center/call/${callId}`);
+                const data = await response.json();
+                
+                if (data.success) {
+                    showCallDetails(data.call);
+                }
+            } catch (error) {
+                console.error('Error loading call details:', error);
+            }
+        }
+
+        // Show call details
+        function showCallDetails(call) {
+            const panel = document.getElementById('callDetailsPanel');
+            const content = document.getElementById('callDetails');
+            
+            const profile = call.caller_profile || {};
+            
+            content.innerHTML = `
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Call ID:</strong> ${call.call_id}</p>
+                        <p><strong>Type:</strong> <span class="emergency-type type-${call.emergency_type}">${call.emergency_type?.toUpperCase()}</span></p>
+                        <p><strong>Severity:</strong> <span class="badge ${getSeverityClass(call.severity)}">${call.severity} - ${call.severity_label}</span></p>
+                        <p><strong>Status:</strong> <span class="badge ${getStatusClass(call.status)}">${call.status}</span></p>
+                    </div>
+                    <div class="col-md-6">
+                        <p><strong>Caller:</strong> ${call.caller_number}</p>
+                        <p><strong>Name:</strong> ${profile.name || 'Unknown'}</p>
+                        <p><strong>Area:</strong> ${profile.area || 'Unknown'}</p>
+                        <p><strong>Time:</strong> ${formatTime(call.timestamp)}</p>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <strong>Transcript:</strong>
+                    <div class="bg-dark p-2 rounded mt-1 small">
+                        "${call.transcript || 'No transcript'}"
+                    </div>
+                </div>
+                ${call.dispatch_actions?.length ? `
+                    <div class="mt-2">
+                        <strong>Dispatch Actions:</strong>
+                        ${call.dispatch_actions.map(a => `
+                            <div class="dispatch-item mt-1">
+                                <strong>${a.department}</strong><br>
+                                <small>${a.action}</small><br>
+                                <small class="text-info">ETA: ${a.estimated_response}</small>
+                            </div>
+                        `).join('')}
+                    </div>
+                ` : ''}
+                <div class="mt-3">
+                    <button class="btn btn-success btn-sm me-2" onclick="updateCallStatus('${call.call_id}', 'resolved')">
+                        <i class="bi bi-check-circle"></i> Resolve
+                    </button>
+                    <button class="btn btn-primary btn-sm me-2" onclick="updateCallStatus('${call.call_id}', 'dispatched')">
+                        <i class="bi bi-send"></i> Mark Dispatched
+                    </button>
+                    <button class="btn btn-secondary btn-sm" onclick="updateCallStatus('${call.call_id}', 'cancelled')">
+                        <i class="bi bi-x-circle"></i> Cancel
+                    </button>
+                </div>
+            `;
+            
+            panel.style.display = 'block';
+        }
+
+        // Update call status
+        async function updateCallStatus(callId, status) {
+            try {
+                const response = await fetch(`/api/call-center/call/${callId}/status`, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ status })
+                });
+                
+                const data = await response.json();
+                if (data.success) {
+                    loadDashboard();
+                    loadHistory();
+                    document.getElementById('callDetailsPanel').style.display = 'none';
+                }
+            } catch (error) {
+                console.error('Error updating status:', error);
+            }
+        }
+
+        // Show caller popup
+        async function showCallerPopup(phoneNumber) {
+            try {
+                const response = await fetch(`/api/call-center/caller/${phoneNumber}`);
+                const data = await response.json();
+                
+                const content = document.getElementById('callerProfileContent');
+                const profile = data.profile || {};
+                
+                content.innerHTML = `
+                    <div class="mb-3">
+                        <i class="bi bi-telephone-fill me-2"></i>
+                        <strong>${phoneNumber}</strong>
+                    </div>
+                    <p><i class="bi bi-person me-2"></i><strong>Name:</strong> ${profile.name || 'Unknown Caller'}</p>
+                    <p><i class="bi bi-geo-alt me-2"></i><strong>Area:</strong> ${profile.area || 'Unknown'}</p>
+                    <p><i class="bi bi-pin-map me-2"></i><strong>Coordinates:</strong> ${profile.latitude || 0}, ${profile.longitude || 0}</p>
+                    <p><i class="bi bi-telephone-history me-2"></i><strong>Previous Calls:</strong> ${profile.previous_calls || 0}</p>
+                    <div class="map-placeholder">
+                        <i class="bi bi-map fs-3 me-2"></i>
+                        Location: ${profile.area || 'Unknown'}
+                    </div>
+                `;
+                
+                document.getElementById('popupOverlay').style.display = 'block';
+                document.getElementById('callerPopup').style.display = 'block';
+            } catch (error) {
+                console.error('Error loading caller:', error);
+            }
+        }
+
+        // Hide caller popup
+        function hideCallerPopup() {
+            document.getElementById('popupOverlay').style.display = 'none';
+            document.getElementById('callerPopup').style.display = 'none';
+        }
+
+        // Simulate a random call
+        async function simulateCall() {
+            try {
+                const response = await fetch('/api/call-center/simulate', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+                
+                const data = await response.json();
+                if (data.success) {
+                    loadDashboard();
+                    loadHistory();
+                    
+                    // Show notification
+                    showNotification(`New call: ${data.call.emergency_type?.toUpperCase()} (Severity ${data.call.severity})`);
+                }
+            } catch (error) {
+                console.error('Error simulating call:', error);
+            }
+        }
+
+        // Submit manual call
+        async function submitManualCall() {
+            const transcript = document.getElementById('emergencyInput').value.trim();
+            const callerNumber = document.getElementById('callerNumberInput').value.trim();
+            
+            if (!transcript) {
+                alert('Please enter emergency transcript');
+                return;
+            }
+            
+            try {
+                const response = await fetch('/api/call-center/intake', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        transcript,
+                        caller_number: callerNumber || undefined
+                    })
+                });
+                
+                const data = await response.json();
+                if (data.success) {
+                    document.getElementById('emergencyInput').value = '';
+                    document.getElementById('callerNumberInput').value = '';
+                    loadDashboard();
+                    loadHistory();
+                    showNotification(`Call processed: ${data.call.emergency_type?.toUpperCase()}`);
+                }
+            } catch (error) {
+                console.error('Error submitting call:', error);
+            }
+        }
+
+        // Show notification
+        function showNotification(message) {
+            // Simple alert for now - could be replaced with toast
+            console.log('Notification:', message);
+        }
+
+        // Helper functions
+        function formatTime(timestamp) {
+            if (!timestamp) return 'N/A';
+            const date = new Date(timestamp);
+            return date.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+        }
+
+        function getSeverityClass(severity) {
+            const classes = {
+                5: 'bg-danger',
+                4: 'bg-warning text-dark',
+                3: 'bg-info',
+                2: 'bg-success',
+                1: 'bg-secondary'
+            };
+            return classes[severity] || 'bg-secondary';
+        }
+
+        function getStatusClass(status) {
+            const classes = {
+                'queued': 'bg-warning text-dark',
+                'ai_handling': 'bg-info',
+                'dispatcher_handling': 'bg-primary',
+                'dispatched': 'bg-success',
+                'resolved': 'bg-secondary',
+                'cancelled': 'bg-dark'
+            };
+            return classes[status] || 'bg-secondary';
+        }
+    </script>
+</body>
+</html>
